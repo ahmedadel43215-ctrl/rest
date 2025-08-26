@@ -1,0 +1,81 @@
+*{
+
+margin: 0%;
+
+}
+
+
+.container{
+
+width: 80%;
+margin: auto;
+
+}
+
+
+.section1{
+
+
+    background-color: aqua;
+}
+
+
+
+.sora{
+
+position: relative;
+background-color: aquamarine;
+
+float: left;
+
+box-sizing: border-box;
+padding: 20px;
+}
+
+
+
+.sora .klam{
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    text-align: center;
+}
+
+
+
+
+.sora img{
+
+    width: 100%;
+}
+
+.layer{
+
+background: rgba(0, 0, 0, 0.7);
+position: absolute;
+top: 0;
+bottom: 0px;
+right: 0;
+left: 0;
+opacity: 0;
+}
+
+.sora:hover .layer{
+
+opacity: 0.7;
+
+
+}
+
+.clear-fix{
+
+    clear: both;
+}
+
+
+
+
+
+
